@@ -1,0 +1,605 @@
+{
+  "data": [
+    {
+      "id": 1,
+      "slug": "hp-smart-tank-585",
+      "name": "HP Smart Tank 585 All-in-One",
+      "brand": "HP",
+      "sku": "HP-ST585",
+      "department": "print-scan",
+      "shortDescription": "Print, copy and scan with refillable tanks and genuinely low running costs.",
+      "specs": [
+        {
+          "label": "Function",
+          "value": "Print · Copy · Scan"
+        },
+        {
+          "label": "Connection",
+          "value": "Wi-Fi + USB"
+        },
+        {
+          "label": "Yield",
+          "value": "6,000 pages"
+        }
+      ],
+      "rating": 4.6,
+      "reviewCount": 128,
+      "stock": 7,
+      "badges": [
+        "Bestseller"
+      ],
+      "glyph": "printer",
+      "accent": "graphite",
+      "currency": "KES",
+      "priceMinor": 3150000,
+      "compareAtMinor": 3490000,
+      "detail": {
+        "overview": [
+          "Refillable ink tanks rather than cartridges, which is the whole argument for this printer in an office that prints every day. A full set of bottles covers thousands of pages, and topping up takes a minute at the desk.",
+          "Wireless setup covers a small team without a print server, and the scanner handles the ordinary work of copying IDs, signing off delivery notes and filing receipts."
+        ],
+        "highlights": [
+          "Refillable tanks — no cartridge cycle to budget for",
+          "Print, copy and scan from a single unit",
+          "Wi-Fi for a shared desk, USB for a single machine"
+        ],
+        "inTheBox": [
+          "Printer",
+          "Starter ink bottles",
+          "Power cable and setup guide"
+        ],
+        "warranty": "12-month manufacturer warranty"
+      }
+    },
+    {
+      "id": 2,
+      "slug": "epson-perfection-v39ii",
+      "name": "Epson Perfection V39II Scanner",
+      "brand": "Epson",
+      "sku": "EP-V39II",
+      "department": "print-scan",
+      "shortDescription": "A slim A4 flatbed for crisp documents, IDs and archive work off one USB cable.",
+      "specs": [
+        {
+          "label": "Format",
+          "value": "A4 flatbed"
+        },
+        {
+          "label": "Resolution",
+          "value": "4800 dpi"
+        },
+        {
+          "label": "Power",
+          "value": "USB powered"
+        }
+      ],
+      "rating": 4.4,
+      "reviewCount": 54,
+      "stock": 12,
+      "badges": [
+        "Staff pick"
+      ],
+      "glyph": "scanner",
+      "accent": "graphite",
+      "currency": "KES",
+      "priceMinor": 1890000,
+      "detail": {
+        "overview": [
+          "A flatbed built for documents rather than photographs: it lies flat on the desk, takes power from the USB cable alone, and produces straight, clean scans of A4 without a warm-up.",
+          "The lid lifts clear for books and bound files, which is what matters when you are digitising an archive rather than a single page."
+        ],
+        "highlights": [
+          "USB powered — one cable, no separate adapter",
+          "4800 dpi, enough for text, IDs and line drawings",
+          "Lid lifts clear for bound documents"
+        ],
+        "inTheBox": [
+          "Scanner",
+          "USB cable",
+          "Quick start guide"
+        ],
+        "warranty": "12-month manufacturer warranty"
+      }
+    },
+    {
+      "id": 3,
+      "slug": "canon-047-toner",
+      "name": "Canon 047 Toner Cartridge",
+      "brand": "Canon",
+      "sku": "CN-047-BK",
+      "department": "print-scan",
+      "shortDescription": "Genuine black toner for the i-SENSYS LBP range, sealed and batch-coded.",
+      "specs": [
+        {
+          "label": "Colour",
+          "value": "Black"
+        },
+        {
+          "label": "Yield",
+          "value": "1,600 pages"
+        },
+        {
+          "label": "Type",
+          "value": "Genuine OEM"
+        }
+      ],
+      "rating": 4.8,
+      "reviewCount": 41,
+      "stock": 24,
+      "badges": [
+        "Genuine"
+      ],
+      "glyph": "package",
+      "accent": "brass",
+      "currency": "KES",
+      "priceMinor": 980000,
+      "detail": {
+        "overview": [
+          "Genuine Canon toner for the i-SENSYS LBP range, sealed and batch-coded so it can be checked against the manufacturer's records.",
+          "Third-party toner is cheaper at the counter and expensive when it leaks into a drum unit. On a printer still under warranty, genuine is the only sensible choice."
+        ],
+        "highlights": [
+          "Genuine Canon — sealed and batch-coded",
+          "Rated for 1,600 pages at 5% coverage",
+          "Keeps the printer's warranty intact"
+        ],
+        "inTheBox": [
+          "One black toner cartridge",
+          "Recycling and disposal instructions"
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "slug": "lenovo-v15-gen4",
+      "name": "Lenovo V15 Gen 4 Laptop",
+      "brand": "Lenovo",
+      "sku": "LN-V15G4",
+      "department": "computers-tech",
+      "shortDescription": "A dependable 15.6-inch machine for business admin, classes and reporting.",
+      "specs": [
+        {
+          "label": "Display",
+          "value": "15.6″ FHD"
+        },
+        {
+          "label": "Memory",
+          "value": "8 GB / 512 GB SSD"
+        },
+        {
+          "label": "Warranty",
+          "value": "12 months"
+        }
+      ],
+      "rating": 4.3,
+      "reviewCount": 76,
+      "stock": 4,
+      "badges": [
+        "Business"
+      ],
+      "glyph": "laptop",
+      "accent": "graphite",
+      "currency": "KES",
+      "priceMinor": 6850000,
+      "compareAtMinor": 7400000,
+      "detail": {
+        "overview": [
+          "A plain, serviceable 15.6-inch machine for admin work: spreadsheets, email, reporting and the occasional call. No gaming pretensions and nothing fragile about it.",
+          "8 GB of memory and a 512 GB SSD are enough for everyday business software, and the full-size screen makes it comfortable to use as a desk machine all day."
+        ],
+        "highlights": [
+          "15.6-inch full-HD screen",
+          "8 GB memory, 512 GB solid-state storage",
+          "Full-size keyboard with a number pad"
+        ],
+        "inTheBox": [
+          "Laptop",
+          "65W charger",
+          "Warranty documentation"
+        ],
+        "warranty": "12-month Lenovo warranty"
+      }
+    },
+    {
+      "id": 5,
+      "slug": "logitech-mk270",
+      "name": "Logitech MK270 Wireless Combo",
+      "brand": "Logitech",
+      "sku": "LG-MK270",
+      "department": "computers-tech",
+      "shortDescription": "Full-size keyboard and mouse on one nano receiver, with long battery life.",
+      "specs": [
+        {
+          "label": "Layout",
+          "value": "Full size"
+        },
+        {
+          "label": "Range",
+          "value": "10 m wireless"
+        },
+        {
+          "label": "Battery",
+          "value": "Up to 24 months"
+        }
+      ],
+      "rating": 4.5,
+      "reviewCount": 203,
+      "stock": 31,
+      "badges": [
+        "Work ready"
+      ],
+      "glyph": "keyboard",
+      "accent": "graphite",
+      "currency": "KES",
+      "priceMinor": 495000,
+      "detail": {
+        "overview": [
+          "One nano receiver drives both the keyboard and the mouse, so a desk gains a full-size layout without two dongles or a Bluetooth pairing ritual.",
+          "Battery life is measured in months rather than days, which is the entire point of a combo like this in an office that would rather not think about it."
+        ],
+        "highlights": [
+          "A single receiver for both keyboard and mouse",
+          "Full-size layout with a number pad",
+          "Up to 24 months of keyboard battery"
+        ],
+        "inTheBox": [
+          "Keyboard",
+          "Mouse",
+          "Nano receiver and batteries"
+        ],
+        "warranty": "12-month manufacturer warranty"
+      }
+    },
+    {
+      "id": 6,
+      "slug": "paperone-a4-80gsm",
+      "name": "PaperOne A4 Copy Paper, 80gsm",
+      "brand": "PaperOne",
+      "sku": "PO-A4-80",
+      "department": "office-paper",
+      "shortDescription": "500 bright-white sheets that feed cleanly through everyday printers.",
+      "specs": [
+        {
+          "label": "Size",
+          "value": "A4 210 × 297 mm"
+        },
+        {
+          "label": "Weight",
+          "value": "80 gsm"
+        },
+        {
+          "label": "Pack",
+          "value": "500 sheets"
+        }
+      ],
+      "rating": 4.7,
+      "reviewCount": 312,
+      "stock": 180,
+      "badges": [
+        "Everyday value"
+      ],
+      "glyph": "notebook",
+      "accent": "sage",
+      "currency": "KES",
+      "priceMinor": 78000,
+      "pack": {
+        "quantity": 500,
+        "unit": "sheet"
+      },
+      "detail": {
+        "overview": [
+          "Bright white 80gsm paper that feeds cleanly through inkjet and laser printers without curling or jamming — the ordinary, reliable ream an office gets through by the box.",
+          "80gsm is heavy enough to print double-sided without the text showing through, which is the usual reason to step up from 70gsm."
+        ],
+        "highlights": [
+          "80gsm — heavy enough for double-sided work",
+          "Bright white for clean contrast",
+          "500 sheets per ream"
+        ],
+        "inTheBox": [
+          "One 500-sheet ream"
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "slug": "lever-arch-files-box",
+      "name": "Lever Arch Files, Box of 10",
+      "brand": "Roi Select",
+      "sku": "RS-LAF10",
+      "department": "office-paper",
+      "shortDescription": "Board files with reinforced spines and window labels for long-term filing.",
+      "specs": [
+        {
+          "label": "Capacity",
+          "value": "70 mm spine"
+        },
+        {
+          "label": "Pack",
+          "value": "10 files"
+        },
+        {
+          "label": "Finish",
+          "value": "Laminated board"
+        }
+      ],
+      "rating": 4.2,
+      "reviewCount": 38,
+      "stock": 46,
+      "badges": [],
+      "glyph": "paperclip",
+      "accent": "clay",
+      "currency": "KES",
+      "priceMinor": 340000,
+      "pack": {
+        "quantity": 10,
+        "unit": "file"
+      },
+      "detail": {
+        "overview": [
+          "Laminated board files with reinforced spines and a window label on each, sold by the box of ten so a filing cabinet can be set up in one go.",
+          "The 70mm spine takes roughly 500 sheets. The lever mechanism is the standard one, so pages can be added in the middle without unloading the file."
+        ],
+        "highlights": [
+          "70mm spine — about 500 sheets per file",
+          "Reinforced edges and metal thumb ring",
+          "Window label on the spine"
+        ],
+        "inTheBox": [
+          "Ten lever arch files",
+          "Spine label inserts"
+        ]
+      }
+    },
+    {
+      "id": 8,
+      "slug": "bic-cristal-box-50",
+      "name": "BIC Cristal Ballpoint Pens, Box of 50",
+      "brand": "BIC",
+      "sku": "BIC-CR50",
+      "department": "writing-supplies",
+      "shortDescription": "The workhorse medium-point ballpoint, bought by the box for a whole office.",
+      "specs": [
+        {
+          "label": "Point",
+          "value": "1.0 mm medium"
+        },
+        {
+          "label": "Ink",
+          "value": "Blue"
+        },
+        {
+          "label": "Pack",
+          "value": "50 pens"
+        }
+      ],
+      "rating": 4.6,
+      "reviewCount": 156,
+      "stock": 92,
+      "badges": [
+        "Bulk buy"
+      ],
+      "glyph": "pencil",
+      "accent": "graphite",
+      "currency": "KES",
+      "priceMinor": 135000,
+      "compareAtMinor": 160000,
+      "pack": {
+        "quantity": 50,
+        "unit": "pen"
+      },
+      "detail": {
+        "overview": [
+          "The medium-point ballpoint that most offices settle on: it writes immediately, it does not leak in a drawer, and nobody minds losing one.",
+          "Bought by the box of fifty it works out at a price where you can leave pens at every desk, counter and meeting room without accounting for them."
+        ],
+        "highlights": [
+          "1.0mm medium point",
+          "Fifty pens per box",
+          "Transparent barrel shows the ink level"
+        ],
+        "inTheBox": [
+          "Fifty blue ballpoint pens"
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "slug": "staedtler-textsurfer-4",
+      "name": "Staedtler Textsurfer Highlighters, 4-pack",
+      "brand": "Staedtler",
+      "sku": "ST-TS4",
+      "department": "writing-supplies",
+      "shortDescription": "Chisel-tip highlighters that stay wet-safe on inkjet and laser prints.",
+      "specs": [
+        {
+          "label": "Tip",
+          "value": "Chisel 2–5 mm"
+        },
+        {
+          "label": "Colours",
+          "value": "4 assorted"
+        },
+        {
+          "label": "Ink",
+          "value": "Water based"
+        }
+      ],
+      "rating": 4.4,
+      "reviewCount": 64,
+      "stock": 3,
+      "badges": [],
+      "glyph": "highlight",
+      "accent": "brass",
+      "currency": "KES",
+      "priceMinor": 48000,
+      "pack": {
+        "quantity": 4,
+        "unit": "pen"
+      },
+      "detail": {
+        "overview": [
+          "Chisel-tip highlighters that stay wet-safe on inkjet and laser prints, so a marked-up document does not smear the text underneath it.",
+          "The chisel tip gives a 2mm line on its edge and a 5mm sweep on its face, which covers both underlining and block highlighting from one pen."
+        ],
+        "highlights": [
+          "Wet-safe on inkjet and laser prints",
+          "Chisel tip: 2mm edge, 5mm face",
+          "Four colours per pack"
+        ],
+        "inTheBox": [
+          "Four highlighters — yellow, green, pink, orange"
+        ]
+      }
+    },
+    {
+      "id": 10,
+      "slug": "mesh-desk-organiser-set",
+      "name": "Mesh Desk Organiser Set",
+      "brand": "Roi Select",
+      "sku": "RS-MDO5",
+      "department": "workspace-school",
+      "shortDescription": "Five coordinated pieces that keep paper, pens and small tools off the desk.",
+      "specs": [
+        {
+          "label": "Pieces",
+          "value": "5 piece set"
+        },
+        {
+          "label": "Material",
+          "value": "Powder-coated mesh"
+        },
+        {
+          "label": "Finish",
+          "value": "Matte black"
+        }
+      ],
+      "rating": 4.1,
+      "reviewCount": 47,
+      "stock": 18,
+      "badges": [
+        "Desk essential"
+      ],
+      "glyph": "grid",
+      "accent": "sage",
+      "currency": "KES",
+      "priceMinor": 325000,
+      "detail": {
+        "overview": [
+          "Five coordinated pieces — letter tray, pen cup, memo holder, document stand and a small drawer — in the same powder-coated mesh, so a desk stops accumulating loose paper.",
+          "Mesh rather than solid panels, which means you can see what is in each tray without lifting anything out of it."
+        ],
+        "highlights": [
+          "Five matched pieces in one finish",
+          "Powder-coated steel mesh",
+          "Non-slip feet on every piece"
+        ],
+        "inTheBox": [
+          "Letter tray, pen cup, memo holder",
+          "Document stand and small drawer unit"
+        ]
+      }
+    },
+    {
+      "id": 11,
+      "slug": "fellowes-lx25-shredder",
+      "name": "Fellowes LX25 Paper Shredder",
+      "brand": "Fellowes",
+      "sku": "FW-LX25",
+      "department": "workspace-school",
+      "shortDescription": "Cross-cut disposal for confidential paper, sized to sit beside a desk.",
+      "specs": [
+        {
+          "label": "Cut",
+          "value": "Cross-cut P-4"
+        },
+        {
+          "label": "Capacity",
+          "value": "8 sheets"
+        },
+        {
+          "label": "Bin",
+          "value": "17 litres"
+        }
+      ],
+      "rating": 4.5,
+      "reviewCount": 29,
+      "stock": 6,
+      "badges": [
+        "Office security"
+      ],
+      "glyph": "package",
+      "accent": "graphite",
+      "currency": "KES",
+      "priceMinor": 1420000,
+      "detail": {
+        "overview": [
+          "A cross-cut shredder sized to sit beside a desk rather than in a service room, cutting eight sheets at a time into P-4 particles.",
+          "P-4 is the level most offices need for anything carrying a name, an account number or a signature. The 17-litre bin empties without tools."
+        ],
+        "highlights": [
+          "Cross-cut to security level P-4",
+          "Eight sheets per pass",
+          "17-litre pull-out bin"
+        ],
+        "inTheBox": [
+          "Shredder head and bin",
+          "Lubricant sheet",
+          "Instruction manual"
+        ],
+        "warranty": "12-month manufacturer warranty"
+      }
+    },
+    {
+      "id": 12,
+      "slug": "casio-fx-991ex",
+      "name": "Casio FX-991EX Scientific Calculator",
+      "brand": "Casio",
+      "sku": "CS-991EX",
+      "department": "workspace-school",
+      "shortDescription": "552 functions with a high-resolution display — the exam-room standard.",
+      "specs": [
+        {
+          "label": "Functions",
+          "value": "552"
+        },
+        {
+          "label": "Display",
+          "value": "Natural-V.P.A.M."
+        },
+        {
+          "label": "Power",
+          "value": "Solar + battery"
+        }
+      ],
+      "rating": 4.9,
+      "reviewCount": 418,
+      "stock": 27,
+      "badges": [
+        "School term ready"
+      ],
+      "glyph": "calculator",
+      "accent": "clay",
+      "currency": "KES",
+      "priceMinor": 295000,
+      "compareAtMinor": 340000,
+      "detail": {
+        "overview": [
+          "The scientific calculator most Kenyan syllabuses and engineering courses are written around, with a high-resolution display that shows fractions, surds and matrices the way they are written on paper.",
+          "Solar cells handle ordinary classroom light and the backup battery covers the rest, so it does not fail in the middle of an exam."
+        ],
+        "highlights": [
+          "552 functions, including matrices and vectors",
+          "Natural display — expressions as written",
+          "Solar with battery backup"
+        ],
+        "inTheBox": [
+          "Calculator",
+          "Hard slide-on cover",
+          "Quick reference card"
+        ],
+        "warranty": "12-month manufacturer warranty"
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "roi-stationers-main",
+  "private": true,
+  "scripts": {
+    "build": "npm run build --prefix client && npm run build --prefix backend"
+  },
+  "dependencies": {
+    "@neon/config": "^1.14.20",
+    "@neon/env": "^2.1.23"
+  }
+}

@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Next.js build output
+.next/
+out/
+build/
+dist/
+.turbo/
+coverage/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Environment variables
+.env
+.env*.local
+.env.production
+.env.development
+
+# OS files
+.DS_Store
+Thumbs.db
+*.pem
+
+# IDE & Editor
+.vscode/
+.idea/
+
+# Turbopack / Vercel
+.turbo/
+.vercel/
+
+# TypeScript
+*.tsbuildinfo
+.neon

@@ -16,6 +16,6 @@ Start the local catalogue and checkout with the development guide. The next shop
 
 ## Workspace
 
-The storefront has its own [manifest](client/package.json) and lockfile. The [backend workspace](backend/pnpm-workspace.yaml) contains the admin app, three API starters and shared packages. Each workspace has a different pnpm pin. Run commands from the directory named in the guide. Both Next apps default to port 3000.
+The storefront has its own [manifest](client/package.json) and lockfile. The [backend workspace](backend/pnpm-workspace.yaml) contains the admin app, three API starters and shared packages. Each workspace has a different pnpm pin. Run commands from the directory named in the guide. The storefront uses port 3001, admin uses 3000, and APIs use 4000–4002.
 
 The [client README](client/README.md) covers icons and frontend commands. The [backend README](backend/README.md) covers the tutorial services and local infrastructure. Its [tooling map](backend/docs/TOOLS.md) records the original tutorial direction. The tracker records decisions about which pieces to use for the store.

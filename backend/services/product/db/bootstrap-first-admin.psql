@@ -1,0 +1,66 @@
+\set ON_ERROR_STOP on
+
+\prompt 'Neon Auth user subject ID: ' admin_subject
+\prompt 'Exact Auth email: ' admin_email
+\prompt 'Operator name for the bootstrap audit: ' bootstrap_operator
+
+BEGIN;
+SELECT pg_advisory_xact_lock(420035::bigint);
+SELECT set_config('roi.bootstrap_admin_subject', :'admin_subject', true);
+SELECT set_config('roi.bootstrap_admin_email', :'admin_email', true);
+SELECT set_config('roi.bootstrap_admin_operator', :'bootstrap_operator', true);
+
+DO $bootstrap$
+DECLARE
+  v_subject text := current_setting('roi.bootstrap_admin_subject', true);
+  v_email text := current_setting('roi.bootstrap_admin_email', true);
+  v_operator text := current_setting('roi.bootstrap_admin_operator', true);
+  v_actor text;
+  v_reason text;
+  v_after jsonb;
+BEGIN
+  IF v_subject IS NULL OR length(btrim(v_subject)) NOT BETWEEN 1 AND 255 THEN
+    RAISE EXCEPTION 'Invalid Neon Auth subject';
+  END IF;
+  IF v_email IS NULL OR length(btrim(v_email)) > 254 OR v_email <> lower(btrim(v_email)) THEN
+    RAISE EXCEPTION 'Use the exact lower-case Neon Auth email';
+  END IF;
+  IF v_operator IS NULL OR length(btrim(v_operator)) NOT BETWEEN 2 AND 100 THEN
+    RAISE EXCEPTION 'Enter the name of the person performing this bootstrap';
+  END IF;
+  IF NOT EXISTS (
+    SELECT 1 FROM neon_auth."user"
+     WHERE id::text = v_subject AND lower(email) = v_email
+  ) THEN
+    RAISE EXCEPTION 'No Neon Auth identity matches the supplied subject and email';
+  END IF;
+  IF EXISTS (SELECT 1 FROM catalogue_admin_staff) THEN
+    RAISE EXCEPTION 'Staff access is not empty; use the authenticated staff manager';
+  END IF;
+  IF EXISTS (
+    SELECT 1 FROM catalogue_admin_staff WHERE active AND role = 'admin'
+  ) THEN
+    RAISE EXCEPTION 'An active admin already exists; use the authenticated staff manager';
+  END IF;
+
+  v_actor := 'bootstrap:neon-console:' || btrim(v_operator);
+  v_reason := 'Initial development admin provisioned through Neon Console by ' || btrim(v_operator) || '.';
+  v_after := jsonb_build_object(
+    'subject', v_subject,
+    'email', v_email,
+    'role', 'admin',
+    'active', true,
+    'provisionedBy', v_actor
+  );
+
+  INSERT INTO catalogue_admin_staff
+    (identity_subject, email, role, active, provisioned_by)
+  VALUES (v_subject, v_email, 'admin', true, v_actor);
+
+  INSERT INTO catalogue_admin_staff_audit
+    (identity_subject, actor_subject, action, reason, before_state, after_state)
+  VALUES (v_subject, v_actor, 'staff.granted', v_reason, '{}'::jsonb, v_after);
+END;
+$bootstrap$;
+
+COMMIT;
