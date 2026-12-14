@@ -1,5 +1,7 @@
 # Roi Stationer & Electronics
 
+[![CI](https://github.com/dennis-andishi/roi-stationers/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/dennis-andishi/roi-stationers/actions/workflows/ci.yml)
+
 A Nairobi stationery and electronics storefront with a Next.js client and a separate TypeScript backend workspace. Customers can browse the catalogue, request a guest quote and submit an order that reserves stock in PostgreSQL. The checkout verifies M-Pesa initiation and settlement against a local simulator. Merchant settlement setup and staff fulfilment are launch work.
 
 ## Project guide
