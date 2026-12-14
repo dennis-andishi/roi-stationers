@@ -42,6 +42,8 @@ The final local service check after restarting the storefront dev server returne
 
 **15 December Git and CI closeout.** The app, backend, Neon project setup, skills and project documentation are committed on `main` at `707307dcc7ed7621cedf5be48a729cc7599c6d56` and pushed to the configured `origin`. GitHub Actions run [49420605880](https://github.com/dennis-andishi/roi-stationers/actions/runs/49420605880) is green: storefront passed frozen install, lint, TypeScript and build in 1m23s; backend passed frozen install, lint, typecheck and build in 53s. The runner used `.node-version` (Node 24.24.0). ENG-01 is now Verified; remaining release gates are tracked separately. [CI workflow](../.github/workflows/ci.yml) · [project tracker](PROJECT-TRACKER.md).
 
+**15 December application follow-up CI.** The later storefront retry/build-isolation change is committed at `f0e18f945e8cc62c944f765bcdc2d7c395f41be5`. Hosted [run 49423638159](https://github.com/dennis-andishi/roi-stationers/actions/runs/49423638159) also passed both CI jobs. Fault injection verified 503 retry recovery, persistent-failure UI with no stale catalogue, and recovery after the proxy returned. Production build and dev server now use separate output directories; a concurrent build left the running storefront healthy. [Details](DELIVERY.md#catalogue-verification) · [Tracker](PROJECT-TRACKER.md).
+
 ## What a customer and a staff member can do
 
 | Journey | Evidence in the project | What remains |
