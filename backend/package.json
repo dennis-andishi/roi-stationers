@@ -8,6 +8,7 @@
     "dev:stop": "powershell -ExecutionPolicy Bypass -File ./scripts/stop-dev.ps1",
     "lint": "turbo lint",
     "typecheck": "turbo typecheck",
+    "test:unit": "pnpm --filter @repo/product-service test:unit",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "infra:up": "docker compose up -d",

@@ -20,6 +20,7 @@ const parsedEnv = z.object({
   DATABASE_URL_UNPOOLED: z.url({ protocol: /^postgres(?:ql)?$/ }).optional(),
   CHECKOUT_DELIVERY_POLICY: z.string().optional(),
   ORDER_HOLD_MINUTES: z.coerce.number().int().min(1).max(1440).default(30),
+  ORDER_EXPIRY_SWEEP_INTERVAL_MS: z.coerce.number().int().min(1000).max(3600000).default(60000),
 }).parse(process.env);
 
 export const env = {
