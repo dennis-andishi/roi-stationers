@@ -12,6 +12,7 @@ import { adminRoutes } from "./admin-routes.js";
 import { mpesaRoutes } from "./mpesa-routes.js";
 import { releaseExpiredOrders } from "./orders.js";
 import { createReservationSweeper } from "./reservation-sweeper.js";
+import { databaseIsReady } from "./readiness.js";
 
 const pool = env.PRODUCT_DATABASE_URL ? createPool(env.PRODUCT_DATABASE_URL) : undefined;
 const policy = loadDeliveryPolicy(env.CHECKOUT_DELIVERY_POLICY, process.env.NODE_ENV === "production");
@@ -40,6 +41,15 @@ app.use("/v1", (_req, res, next) => {
 
 app.get("/health", (_req, res) => {
   res.json(health("product-service"));
+});
+
+app.get("/ready", async (_req, res) => {
+  const ready = await databaseIsReady(pool);
+  res.status(ready ? 200 : 503).json({
+    service: "product-service",
+    status: ready ? "ready" : "not_ready",
+    dependencies: { postgresql: ready ? "available" : "unavailable" },
+  });
 });
 
 app.get("/products", async (_req, res) => {

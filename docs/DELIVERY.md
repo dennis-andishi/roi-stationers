@@ -379,6 +379,10 @@ Added a dynamically rendered `robots.txt` and `sitemap.xml`. Robots disallows ch
 
 The product service now starts an immediate reservation sweep when PostgreSQL is configured, then repeats at `ORDER_EXPIRY_SWEEP_INTERVAL_MS` (default 60,000; accepted range 1,000–3,600,000 ms). A sweep uses the existing transactional expiry/release operation, coalesces concurrent timer ticks, drains full 100-order batches, and logs a count only when stock was released. Transient errors log a safe error name and the next tick retries. The one-shot `orders:release-expired` command remains available for operators. Two focused Node tests passed for full-batch draining, overlap coalescing, stop behavior and retry after an error; product service typecheck and build passed. OPS-02 remains Partial until the scheduled worker is deployed and observed against a staging database with an expired synthetic reservation. No orders or inventory were changed in the development database during this verification.
 
+## Product service readiness
+
+Added `GET /ready` as a database-aware readiness probe while preserving `/health` as process liveness. The readiness endpoint runs `SELECT 1`, returns HTTP 200 with PostgreSQL `available` when connected, and returns HTTP 503 with no connection details when the database is absent or unavailable. Unit checks cover missing-pool and query-failure handling; the running Neon-backed product service returned HTTP 200 for both `/health` and `/ready`, with PostgreSQL reported available. This does not yet prove a deployment platform is configured to honor readiness; OPS-03 remains Partial until staging checks gate traffic on `/ready` during database loss and recovery.
+
 ## Framework and dependency verification
 
 **14 December 2026 · local CI environment: Node 24.24.0.** Dependency resolution and workspace CI commands were rerun after the framework patch. Frozen installs without script suppression passed in both workspaces. Commands matching `.github/workflows/ci.yml` passed:

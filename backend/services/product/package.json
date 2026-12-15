@@ -11,7 +11,7 @@
     "db:seed:demo": "tsx src/catalogue-cli.ts seed-demo",
     "catalogue:import-approved": "tsx src/catalogue-cli.ts import-approved",
     "orders:release-expired": "tsx src/orders-cli.ts",
-    "test:unit": "node --test test/reservation-sweeper.mjs",
+    "test:unit": "node --test test/reservation-sweeper.mjs test/readiness.mjs",
     "payments:reconcile": "tsx src/mpesa-cli.ts",
     "mpesa:simulator": "node test/mpesa-simulator.mjs",
     "lint": "eslint .",
