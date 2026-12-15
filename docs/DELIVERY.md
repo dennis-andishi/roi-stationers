@@ -371,6 +371,10 @@ Update the [project tracker](PROJECT-TRACKER.md) with dated evidence after each 
 
 
 
+## 15 December storefront crawl metadata
+
+Added a dynamically rendered `robots.txt` and `sitemap.xml`. Robots disallows checkout, private guest order tracking and wishlist pages. The sitemap lists the storefront root and only products returned by the current catalogue API, so production catalogue approval filters apply automatically. Both endpoints return HTTP 200 on the running storefront; robots emitted the expected crawl exclusions. This workspace has no `STOREFRONT_URL`, so the sitemap correctly returned an empty URL set and omitted the sitemap directive from robots. With an HTTPS origin configured at runtime, the dynamic routes will include canonical absolute URLs and the current catalogue. Client production build passed with lint/type validation; Next reports both metadata routes as dynamic server-rendered routes. SEO-01 remains Partial until the owner configures the production origin and a review confirms that only approved products appear.
+
 ## Framework and dependency verification
 
 **14 December 2026 · local CI environment: Node 24.24.0.** Dependency resolution and workspace CI commands were rerun after the framework patch. Frozen installs without script suppression passed in both workspaces. Commands matching `.github/workflows/ci.yml` passed:
