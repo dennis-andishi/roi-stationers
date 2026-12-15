@@ -21,6 +21,7 @@ const parsedEnv = z.object({
   CHECKOUT_DELIVERY_POLICY: z.string().optional(),
   ORDER_HOLD_MINUTES: z.coerce.number().int().min(1).max(1440).default(30),
   ORDER_EXPIRY_SWEEP_INTERVAL_MS: z.coerce.number().int().min(1000).max(3600000).default(60000),
+  PAYMENT_RECONCILE_INTERVAL_MS: z.coerce.number().int().min(5000).max(3600000).default(60000),
 }).parse(process.env);
 
 export const env = {

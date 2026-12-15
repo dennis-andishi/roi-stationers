@@ -13,6 +13,8 @@ import { mpesaRoutes } from "./mpesa-routes.js";
 import { releaseExpiredOrders } from "./orders.js";
 import { createReservationSweeper } from "./reservation-sweeper.js";
 import { databaseIsReady } from "./readiness.js";
+import { reconcileOutstandingPayments } from "./mpesa.js";
+import { createPaymentReconciliationWorker } from "./payment-reconciliation-worker.js";
 
 const pool = env.PRODUCT_DATABASE_URL ? createPool(env.PRODUCT_DATABASE_URL) : undefined;
 const policy = loadDeliveryPolicy(env.CHECKOUT_DELIVERY_POLICY, process.env.NODE_ENV === "production");
@@ -132,4 +134,9 @@ app.listen(env.PRODUCT_SERVICE_PORT, () => {
 if (pool) {
   const reservationSweeper = createReservationSweeper(() => releaseExpiredOrders(pool));
   reservationSweeper.start(env.ORDER_EXPIRY_SWEEP_INTERVAL_MS);
+}
+
+if (pool && daraja) {
+  const paymentReconciler = createPaymentReconciliationWorker(() => reconcileOutstandingPayments(pool, daraja));
+  paymentReconciler.start(env.PAYMENT_RECONCILE_INTERVAL_MS);
 }
